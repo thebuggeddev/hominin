@@ -5,7 +5,8 @@ const root = path.resolve(__dirname, '..')
 const publicFiles = [
   'index.html', 'app.js', 'interaction.js', 'study.js', 'studies.js',
   'data.js', 'atlas.css', 'study.css', 'responsive.css', 'models/catalog.js',
-  'assets/viewer.js', 'assets/icons.js', 'assets/mark.svg', 'assets/grain.svg'
+  'assets/viewer.js', 'assets/icons.js', 'assets/mark.svg', 'assets/grain.svg',
+  'assets/hominin-atlas.jpg'
 ]
 for (const [folder, pattern] of [
   ['art', /^[a-z-]+\.webp$/],

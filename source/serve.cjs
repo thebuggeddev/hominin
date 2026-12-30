@@ -8,7 +8,7 @@ const types = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
   '.css': 'text/css; charset=utf-8', '.txt': 'text/plain; charset=utf-8',
   '.glb': 'model/gltf-binary', '.svg': 'image/svg+xml',
-  '.webp': 'image/webp', '.woff2': 'font/woff2'
+  '.webp': 'image/webp', '.jpg': 'image/jpeg', '.woff2': 'font/woff2'
 }
 
 const server = http.createServer((req, res) => {

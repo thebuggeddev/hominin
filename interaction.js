@@ -1,3 +1,7 @@
+const tripoNotice=$('.tripo-notice')
+const tripoDismissedKey='hominin:tripo-dismissed'
+try{tripoNotice.hidden=localStorage.getItem(tripoDismissedKey)==='1'}
+catch{tripoNotice.hidden=false}
 const imports=new Map(), ignoreModels=new Set()
 let loadCount=0, rendererReady, pendingModel
 function disableModel(){
@@ -97,6 +101,11 @@ document.addEventListener('click',e=>{
  if(!['rotate','zoom','layers','larger','smaller','fit','decor','disc','labels'].includes(a))hidePop()
  if(target.closest('#results'))clearSearch()
  switch(a){
+  case 'dismiss-tripo':
+   tripoNotice.hidden=true
+   try{localStorage.setItem(tripoDismissedKey,'1')}catch{}
+   $('.brand').focus({preventScroll:true})
+   break
   case 'pick':choose(n);break
   case 'home':choose(0);break
   case 'explore':reset();window.scrollTo({top:0});break

@@ -24,6 +24,21 @@ svg.ico{width:1.32em;height:1.32em;display:block;flex-shrink:0;stroke-width:1.55
 h1,h2,h3,h4,p,ul,figure{margin:0}h1,h3,h4{font-weight:400}
 h2,.eyebrow{font:400 var(--small)/1.15 var(--hand);letter-spacing:.12em;text-transform:uppercase}
 [hidden]{display:none!important}
+.tripo-notice{
+ position:relative;display:flex;align-items:center;justify-content:center;gap:.85rem;
+ min-height:2.75rem;padding:.4rem 3rem;text-align:center;
+ background:#412f32;color:#fff3df;box-shadow:inset 0 -3px #392326,inset 0 -4px #ffd5b65c;
+ font:italic 1.13rem/1.2 var(--body)
+}
+.tripo-notice strong{font:500 1.08em/1 var(--body)}
+.tripo-notice .spark{color:#ef9e81;font:1rem var(--body)}
+.tripo-notice a{color:#ffceaa;text-decoration-thickness:1px;text-underline-offset:.17em}
+.tripo-notice a:hover{color:white}
+.tripo-notice a svg.ico{height:.83em;width:.83em;stroke-width:2}
+.tripo-notice button{position:absolute;right:var(--pad);top:50%;transform:translateY(-50%);width:2.75rem;height:2.75rem;display:grid;place-items:center;outline-offset:-5px}
+.tripo-notice button svg.ico{height:1.18rem;width:1.18rem}
+.tripo-notice button:hover{background:#ffceaa1a}
+.tripo-notice :focus-visible{outline-color:#ffceaa}
 .page{margin:auto;max-width:1810px;padding:0 var(--pad)}
 header,nav,.brand,.profile,.search,.btn,.sidehead,.chip,.tool,.row,.inline,.fact,.tab,.icon-btn{display:flex;align-items:center}
 header{height:clamp(80px,6.7vw,116px);gap:1.2vw;padding:0 .8vw;position:relative;z-index:5}

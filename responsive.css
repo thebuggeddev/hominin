@@ -227,6 +227,11 @@ html{scroll-padding-bottom:84px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 #stand em.long{font-size:2.23cqw}
 @media(max-width:720px){#stand em.long{font-size:2.66cqw}}
+@media(max-width:35rem){
+ .tripo-notice{flex-direction:column;gap:.12rem;padding:.43rem 2.8rem .65rem;font-size:1.04rem}
+ .tripo-notice .spark{display:none}
+ .tripo-notice button{right:0}
+}
 /* Short landscape displays keep the entire viewer above the tab strip. */
 @media(orientation:landscape) and (min-width:560px) and (max-width:960px) and (max-height:530px){
  :root{--gap:8px;--pad:9px}
@@ -238,7 +243,8 @@ html{scroll-padding-bottom:84px}
  nav button{font-size:11px;gap:6px;padding:5px 2px}
  nav button .ico{width:17px;height:17px}
  .switcher{display:none}
- main{grid-template-columns:clamp(92px,15vw,128px) 1fr;grid-template-rows:max(231px,calc(100svh - 101px - env(safe-area-inset-bottom))) auto}
+ .tripo-notice:not([hidden]) + .page{--notice-height:2.75rem}
+ main{grid-template-columns:clamp(92px,15vw,128px) 1fr;grid-template-rows:max(231px,calc(100svh - 101px - var(--notice-height,0px) - env(safe-area-inset-bottom))) auto}
  .side{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 34px;gap:3px;padding:4px}
  .sidehead{grid-row:2;height:100%}
  .save-filter,.all{height:32px;width:100%;min-height:0}

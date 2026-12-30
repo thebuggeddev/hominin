@@ -10,7 +10,11 @@ for (const name of files) {
   assert(fs.statSync(path.join(root, name)).size > 0, name)
   if (name.endsWith('.js')) new vm.Script(read(name).toString(), { filename: name })
 }
-for (const [, ref] of read('index.html').toString().matchAll(/(?:src|href)="([^"]+)"/g)) {
+const html = read('index.html').toString()
+const tripo = 'https://studio.tripo3d.ai/?via=thebuggeddev&amp;invite_code=XBT2C4'
+assert(html.includes('href="' + tripo + '" target="_blank" rel="noopener noreferrer sponsored"'))
+for (const [, ref] of html.matchAll(/(?:src|href)="([^"]+)"/g)) {
+  if (ref === tripo) continue
   assert(files.has(ref), 'Unknown HTML asset ' + ref)
 }
 for (const name of publicFiles.filter(f => f.endsWith('.css'))) {

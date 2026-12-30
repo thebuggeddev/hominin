@@ -42,6 +42,10 @@ The site is static. It runs at the root of a domain or in a subfolder. It uses r
 
 For a host connected to Git, set the build command to `node source/stage.cjs` and the publish directory to `dist`. For a host that serves a repository folder directly, the root already contains the complete website. The staged export leaves out development files.
 
+For a self-hosted social preview, update the absolute `og:image` and `twitter:image` addresses in `index.html` to point to your copy of `assets/hominin-atlas.jpg`. To render a new preview from the models, run `node source/share.cjs` with the local server running on port 8627 and Chrome and the development dependencies installed.
+
+The dismissible Tripo banner uses the project's referral link. You can change the link and offer in `index.html` and the corresponding checks in `source/validate.cjs` and `source/public-check.cjs`.
+
 ## Study the collection
 
 - Choose a species from the sidebar or use **Library** in the phone navigation. Search by name, feature, place or fossil.
