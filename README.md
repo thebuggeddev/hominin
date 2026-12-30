@@ -2,9 +2,9 @@
 
 Explore human evolution through eight interactive skulls, from *Ardipithecus ramidus* to *Homo sapiens*. Rotate a model, inspect its landmarks, compare two species and see which fossils inform each reconstruction.
 
-**[Open the atlas](https://anatomy-atelier-skulls.thebuggeddev.chatgpt.site/)** · **[Download ZIP](https://github.com/thebuggeddev/hominin/archive/refs/heads/main.zip)** · **[Models and evidence](docs/models.md)**
+**[Open the atlas](https://hominin-atlas.thebuggeddev.chatgpt.site/)** · **[Download ZIP](https://github.com/thebuggeddev/hominin/archive/refs/heads/main.zip)** · **[Models and evidence](docs/models.md)**
 
-[![Hominin Atlas showing the Homo sapiens skull with surface landmarks, species library and illustrated study cards](docs/preview.webp)](https://anatomy-atelier-skulls.thebuggeddev.chatgpt.site/)
+[![Hominin Atlas showing the Homo sapiens skull with surface landmarks, species library and illustrated study cards](docs/preview.webp)](https://hominin-atlas.thebuggeddev.chatgpt.site/)
 
 ## Run locally
 
