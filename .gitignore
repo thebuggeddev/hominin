@@ -1,0 +1,14 @@
+node_modules/
+dist/
+offline/
+tmp/
+output/
+source/tests/
+models/*.glb
+*.blend*
+*.log
+.env*
+.DS_Store
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fdf6ec">
+<title>Hominin Atlas · Human evolution in 3D</title>
+<meta name="description" content="Explore eight hominin skulls in 3D. Compare their features, study fossil evidence and follow changes in brain shape through time.">
+<meta property="og:title" content="Hominin Atlas">
+<meta property="og:description" content="Explore human evolution through eight interactive skulls, illustrated studies and fossil evidence.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="atlas.css">
+<script defer src="assets/icons.js"></script>
+<script defer src="data.js"></script>
+<script defer src="studies.js"></script>
+<script defer src="models/catalog.js"></script>
+<script defer src="app.js"></script>
+<script defer src="study.js"></script>
+<script defer src="interaction.js"></script>
+<link rel="stylesheet" href="study.css">
+<link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+<div class="page">
+<header>
+ <button class="brand" data-action="home">Hominin Atlas<sup>✦</sup></button>
+ <span class="tagline">Explore human evolution</span>
+ <nav aria-label="Main"></nav>
+ <div class="search-wrap"><label class="search"><span data-icon="Search"></span><input type="search" aria-label="Search species, traits and lessons" placeholder="Search species, traits…" autocomplete="off" id="find"></label><div class="drop" id="results" hidden></div></div>
+ <button class="profile" data-action="profile" aria-label="Your study progress"><span><img src="art/artist.webp" alt=""></span><i data-icon="ChevronDown"></i></button>
+</header>
+<div class="switcher" aria-label="Choose a species">
+ <button data-action="previous" aria-label="Previous species"><i data-icon="ChevronLeft"></i></button>
+ <button data-action="library" id="selected-head" aria-label="Open species library"></button>
+ <button data-action="following" aria-label="Next species"><i data-icon="ChevronRight"></i></button>
+</div>
+<main>
+ <aside class="side panel"><div class="sidehead"><h2>Species library</h2><button class="icon-btn save-filter" aria-label="Show saved species" title="Show saved species" data-action="saved"><i data-icon="Bookmark"></i></button></div>
+ <div id="species" aria-label="Select species"></div>
+ <button class="all btn" data-action="library">View all species <i data-icon="ChevronRight"></i></button></aside>
+ <section id="stage" class="panel" aria-label="Skull viewer">
+   <button class="guide" data-action="headstudy"></button>
+   <button class="tip" data-action="help"><span><i data-icon="Lightbulb"></i>Tip</span><span id="tiptext">Drag to turn the skull.<br>Choose a label to study<br>each feature up close.</span><img src="art/sketch.webp" alt=""></button>
+   <div class="lineage" role="group" aria-label="Quick views"></div>
+   <div id="stand"><img src="art/disc.webp" alt=""><em></em></div>
+   <div id="specimen" tabindex="0" role="group" aria-label="Skull. Drag or use arrow keys to turn. Press plus or minus to zoom."><img alt="" id="skull" draggable="false"><canvas hidden></canvas></div>
+   <div id="markers"></div>
+   <div class="tools" role="group" aria-label="Viewer controls"></div>
+   <div class="viewtools"><button class="label-toggle chip" data-action="labels"></button><button class="disc chip" data-action="disc"></button><button class="auto chip" data-action="auto"></button></div>
+   <button class="exit chip" data-action="isolate"><i data-icon="Shrink"></i>Exit isolate</button>
+   <button type="button" id="angle" hidden></button>
+   <div id="popover" class="drop" hidden></div>
+ </section>
+ <article id="info" class="panel" aria-label="Species details"></article>
+</main>
+<section id="shelf" aria-label="Further study"></section>
+<footer><span>3D & illustrated reconstructions · Approximate dates and volumes</span><button data-action="sources">Scientific sources &amp; methods <i data-icon="ArrowUpRight"></i></button></footer>
+</div>
+<dialog aria-labelledby="dialogTitle"><div id="modal"></div></dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<input type="file" id="upload" accept=".glb,model/gltf-binary" hidden>
+<noscript>This atlas needs JavaScript to open its interactive plates.</noscript>
+</body></html>

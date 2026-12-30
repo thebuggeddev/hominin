@@ -1,0 +1,31 @@
+{
+  "name": "hominin-atlas",
+  "version": "1.0.0",
+  "description": "An interactive, illustrated atlas of human evolution with eight 3D skull reconstructions",
+  "scripts": {
+    "start": "node source/serve.cjs",
+    "stage": "node source/stage.cjs",
+    "build": "node source/prepare.cjs && esbuild source/viewer.mjs --bundle --format=iife --minify --outfile=assets/viewer.js && npm run stage",
+    "standalone": "node source/standalone.cjs",
+    "test": "node source/validate.cjs",
+    "test:browser": "node source/check.cjs && node source/model-check.cjs && node source/surface-check.cjs && node source/evidence-check.cjs",
+    "test:live": "node source/public-check.cjs"
+  },
+  "type": "commonjs",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thebuggeddev/hominin.git"
+  },
+  "devDependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.1",
+    "@fontsource/caveat": "^6.0.1",
+    "@fontsource/eb-garamond": "^6.0.1",
+    "@fontsource/kalam": "^6.0.0",
+    "esbuild": "^0.28.2",
+    "lucide": "^1.96.0",
+    "playwright-core": "^1.66.1",
+    "three": "^0.187.0",
+    "three-mesh-bvh": "^0.9.8"
+  }
+}
